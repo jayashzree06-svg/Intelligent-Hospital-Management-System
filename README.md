@@ -109,3 +109,20 @@ BCA Student | Aspiring Python Developer
 ⭐ If you find this project interesting, feel free to explore the repository!
 
 This project is developed for educational purposes. Doctor and medicine suggestions are predefined examples, not clinical recommendations. It is not a substitute for professional medical diagnosis or treatment.
+
+
+---
+
+## 📸 Application Screenshots
+
+### 1. Admin Login
+![Admin Login](hospital-login%20page.png)
+
+### 2. Main Dashboard
+![Hospital Dashboard](hospital-dashboard.png)
+
+### 3. Patient Management
+![Patient Management](hospital-patient%20management.png)
+
+### 4. Appointment Booking
+![Appointment Booking](hospital-appointment%20booking.png)
