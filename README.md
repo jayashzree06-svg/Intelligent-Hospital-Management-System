@@ -69,13 +69,21 @@ Prerequisites: Python 3 installed on your system.
 
 git clone https://github.com/jayashzree06-svg/Intelligent-Hospital-Management-System.git
 
-2. Navigate to the project directory.
-3. Configure your local admin credentials in "config.py".
-4. Run the application:
+2. Navigate to the project directory:
+
+cd Intelligent-Hospital-Management-System
+
+3. Create your local configuration file by copying the example:
+
+copy config.example.py config.py
+
+4. Open "config.py" and replace the sample username and password with your own admin credentials.
+
+5. Run the application:
 
 python "HOSPITAL PROJECT01.py"
 
-The SQLite database is created or accessed by the application locally.
+Note: The "config.py" file contains private login credentials and should not be uploaded to GitHub. The SQLite database is created or accessed locally by the application.
 
 🔮 Future Enhancements
 
