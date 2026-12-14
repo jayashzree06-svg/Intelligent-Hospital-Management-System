@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Hospital Management System - Private Files
+config.py
+hospital.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Local environment files
+.env
