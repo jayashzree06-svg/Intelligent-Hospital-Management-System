@@ -44,13 +44,12 @@ Manual record export| Supports exporting patient records to CSV.
 - Improves Accessibility of Records: Makes patient information easier to retrieve and export.
 - Reduces Repetitive Tasks: Automates selected routine operations.
 
-🛠️ Technology Stack
-
-Technology| Purpose
-Python| Application development
-Tkinter| Graphical User Interface
-SQLite| Database management
-CSV| Data export
+| Technology | Purpose |
+|---|---|
+| Python | Application Development |
+| Tkinter | Graphical User Interface |
+| SQLite | Database Management |
+| CSV | Data Export |
 
 ⚙️ How It Works
 
